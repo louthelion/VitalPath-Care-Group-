@@ -44,6 +44,32 @@
  */
 window.VITALPATH_NEWS = [
   {
+    headline: "Florida's record dengue year reaches 761 locally caught cases as new cases continue into winter",
+    dateISO: "2026-12-29",
+    dateDisplay: "Tuesday, December 29, 2026",
+    lane: "florida",
+    body: [
+      "Florida's dengue outbreak has continued into the winter weeks, according to the latest state figures reported on December 24. The Florida Department of Health counted 761 cases of dengue caught locally inside Florida in 2026 as of December 19. That total is far above the state's previous modern record of 199 cases in 2023, and well above the 62 cases recorded in 2025. The report described this year's outbreak as the largest in the United States in decades.",
+      "New cases had eased for a few weeks, then rose again. The state reported 33 locally acquired cases in the week ending December 12, and 21 new cases in the week ending December 19. Twenty of those 21 latest cases were in Hillsborough and Pinellas counties, on Florida's west coast southwest of Orlando. Hillsborough County has been the center of the outbreak, with 525 cases as of December 19, while Pinellas County had climbed to 176 cases. In total, locally acquired cases have been reported in 12 Florida counties, and the state has also recorded 618 cases in people who had traveled to a dengue-endemic area in the two weeks before their illness began.",
+      "Cooler weather has not ended the risk, according to specialists quoted in the report. Eva Buckner, an associate professor and extension specialist with the UF/IFAS Florida Medical Entomology Laboratory, said by email that many mosquito species can survive cooler conditions and that mosquito eggs can remain viable until conditions become favorable again, so activity can rebound when temperatures rise. She also noted that Florida continues to have local transmission of the dengue virus in the Tampa Bay area, and that travel-associated cases can provide future opportunities for local transmission.",
+      "State officials said they are continuing mosquito surveillance and control work with local partners. Florida Department of Health press secretary Isabella White urged residents to use insect repellent, avoid areas with large mosquito populations, and wear long pants and shirts when possible, especially around sunrise and sunset when mosquitoes are most active. The department also describes a general “drain and cover” approach for households — draining standing water from containers around the home and covering exposed skin — as part of its public information on mosquito-borne illness. This story is general public-health information only, never medical advice."
+    ],
+    source: "Source: Sarasota Herald-Tribune, reporting Florida Department of Health figures — December 24, 2026"
+  },
+  {
+    headline: "New federal forecast: U.S. nursing shortage narrows for registered nurses by 2039, but stays deep for practical nurses and rural areas",
+    dateISO: "2026-12-29",
+    dateDisplay: "Tuesday, December 29, 2026",
+    lane: "national",
+    body: [
+      "A new federal workforce forecast published in December 2026 projects that the United States will remain short of nurses for years, though the gap for registered nurses is expected to get smaller over time. The Health Resources and Services Administration (HRSA), the federal agency that models health workforce supply and demand, expects a shortage of 227,960 registered nurses in 2029 — a gap of about 7 percent. By 2039, that registered-nurse gap is projected to narrow to 97,440 full-time positions, or about 3 percent of the need.",
+      "The picture is much harder for practical nurses. HRSA projects a shortage of 252,560 practical nurses in 2039, equal to about 30 percent of the need — meaning there may be only about 70 practical nurses for every 100 needed. Where a person lives also matters a great deal. For 2039, HRSA expects an 11 percent registered-nurse shortage outside large city areas, compared with only 1 percent in metro areas. State results vary widely: Georgia is expected to have only 75 percent of the registered nurses it needs, while California is projected to have the largest numerical shortfall, at about 76,000 registered nurses.",
+      "The summaries of the federal data point to several reasons behind the shortage. More than 138,000 nurses left the work between 2022 and 2024, and about 40 percent of nurses say they plan to leave or retire by 2029. Nursing schools also turned away more than 92,000 qualified applications in 2025, with limited teachers, clinical placements, and funding cited as constraints. At the same time, demand for care continues to grow as the population ages — the median age of nurses in the 2024 survey was 50.",
+      "There are some signs of easing in hospitals today. The newest hospital report cited in the summary puts the share of open registered-nurse jobs at 8.6 percent, down from 9.6 percent the year before, though the report counts those jobs in a new way, so part of the change may reflect the method rather than the staffing itself. The Bureau of Labor Statistics counts about 180,800 openings for registered nurses each year. HRSA notes that its figures are forecasts, not facts about the future, and that they change if graduation, leaving, or participation patterns change. This story is workforce information only, never medical advice."
+    ],
+    source: "Source: Nursevia, summarizing HRSA December 2026 workforce projections — December 25, 2026"
+  },
+  {
     headline: "Florida dengue cases reach 651 in the largest U.S. outbreak in decades; Orange County is under a mosquito-borne illness alert",
     dateISO: "2026-11-20",
     dateDisplay: "Friday, November 20, 2026",
