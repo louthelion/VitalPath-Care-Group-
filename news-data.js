@@ -44,6 +44,45 @@
  */
 window.VITALPATH_NEWS = [
   {
+    headline: "Orlando Health sets Thursday morning, December 31, to start bringing its Epic record system back across all 28 hospitals after a cyberattack",
+    dateISO: "2026-12-30",
+    dateDisplay: "Wednesday, December 30, 2026",
+    lane: "florida",
+    body: [
+      "Orlando Health will start moving its whole organization back onto its Epic electronic health record on the morning of Thursday, December 31, Becker's Hospital Review reported on December 29, citing the health system's update of that day. Orlando Health is a 28-hospital system based in Orlando, Florida. It took select IT systems offline on December 20 after a cyberattack, and its staff have been working through the outage since then.",
+      "The step that had to come first was census reconciliation — matching each hospital's list of current patients back against the record system. In its December 29 update, the system said that reconciliation was nearly finished across the enterprise and should reach 100 percent by midday, with access teams from IT, Epic, nursing and revenue management doing the work. The announcement came one day after Orlando Health finished census reconciliation at its first five hospitals, a step it had described as the first toward bringing Epic back online in a limited capacity.",
+      "Orlando Health called the systemwide go-live schedule aggressive, and said its team members, nurses and physicians wanted that pace; go-live teams will monitor the process. The same update told leaders and timekeepers to enter all timesheet adjustments into the UKG timekeeping system by 5 p.m. Eastern on December 29 — a sign of how much of the recovery runs through the workforce systems that track who worked, and when, during the days the main systems were down.",
+      "The system has linked the attack to Artex, an AI-enabled hacking tool, and said on December 26 that it believed the incident was contained. Becker's noted that in November the FBI warned that attackers were using Artex against healthcare and nine other sectors. The December 29 Becker's report did not state whether patient data was taken in the attack, and no such finding is claimed here. This story is health-system and workforce information only, never medical advice."
+    ],
+    source: "Source: Becker's Hospital Review, reporting Orlando Health's December 29, 2026 update — December 29, 2026"
+  },
+  {
+    headline: "Florida flu report for December 13–19: emergency flu diagnoses held level, positive tests rose, and seniors' hospital admissions climbed fastest",
+    dateISO: "2026-12-30",
+    dateDisplay: "Wednesday, December 30, 2026",
+    lane: "florida",
+    body: [
+      "Florida's newest flu report, covering December 13 to 19, is the first the Florida Department of Health has posted since the week that ended November 21, and it was the newest state data available as of Monday, December 28, The Florida Press reported. The share of emergency department visits that ended in a flu diagnosis did not change from the average of the previous three weeks — read from the state's chart, a little more than 3 percent of visits that week — while the share of flu tests coming back positive increased, and emergency visits for flu-like symptoms also increased. The main strain remained influenza A H1N1, and three new flu outbreaks were reported: two in Seminole County, in Central Florida, and one in Highlands County.",
+      "Older Floridians are carrying the heaviest load. Counting hospital admissions with a flu diagnosis since the season began on October 4, per 100,000 people, the rate for adults 65 and older reached 158.3 by December 19, up from 87.8 in the November report — compared with 27.6 for people 17 and younger and 30.8 for adults 18 to 64. The report put a person 65 or older at about five times as likely to be admitted with flu as an adult under 65. Flu deaths followed the same pattern, at 4.3 per 100,000 in the oldest group, up from 2.0 in November, against 0.3 for adults 18 to 64. One child has died of a flu-related illness in Florida this season; the report listed the child as unvaccinated and as having an underlying medical condition.",
+      "By region, only Florida's central east region was rising in the latest week: the northwest and north central regions and the southeast decreased, and the northeast, central west and southwest showed no change. A 'decreased' label in the state report means the latest week was at least a tenth of a percentage point below the recent average — it does not mean flu is gone from that region.",
+      "The numbers come with a warning from the department itself. Its tracking system, ESSENCE-FL, had an outage, and the department says data from some hospitals and clinics may be missing or incomplete, calling the result a temporary gap in reporting, not a real decrease in respiratory illness activity. No state reports were posted for the three weeks between November 21 and December 13; the latest report drew on 404 emergency departments, and all of its figures are provisional and may be revised. For national context, the same article cited the CDC report for the week ending December 12, which estimated at least 10 million flu illnesses, 140,000 hospitalizations and 7,800 deaths across the United States so far this season. This story is general public-health information only, never medical advice."
+    ],
+    source: "Source: The Florida Press, reporting the Florida Department of Health flu review for December 13–19, 2026 — December 28, 2026"
+  },
+  {
+    headline: "About 1,000 nurses at a Hartford hospital file to unionize, citing staffing levels and patient safety",
+    dateISO: "2026-12-30",
+    dateDisplay: "Wednesday, December 30, 2026",
+    lane: "national",
+    body: [
+      "About 1,000 registered nurses at Saint Francis Hospital in Hartford, Connecticut, have filed a petition to unionize, with dual representation from the Massachusetts Nurses Association and National Nurses United, the Hartford Courant reported on December 29. The nurses filed for an election with the National Labor Relations Board on December 22; the board will decide the logistics and timing of the election, according to the Massachusetts Nurses Association. Hospital management did not agree to recognize the nurses' union after a recognition letter was delivered, the association said.",
+      "The nurses say they have raised concerns for several years about inadequate staffing levels, a lack of equipment and patient safety, and that administrators at Trinity Health of New England, which owns the hospital, have not addressed them. Laura Veneziano, a registered nurse at the hospital, said: “We are organizing because we have a professional, ethical and moral obligation to advocate for the safety of our patients.” Nurses who spoke to the Courant said staffing has not kept pace with a growing number of patients, and that when support staff are also limited, nurses end up doing the work of nursing assistants as well as their own.",
+      "Staffing-plan compliance is part of the dispute. The nurses said the hospital is not in compliance with a state law that requires hospitals to meet their staffing plans for nurse-to-patient ratios 80 percent of the time. Brittany Schaefer, a spokesperson for the Connecticut Department of Public Health, said that on July 1 the hospital attested it was not in compliance with at least 80 percent of the nursing assignments in its staffing plan, and that the hospital was issued a civil penalty of $5,000. Over the last two years, the state department has cited Saint Francis for inadequate staffing, three patient deaths, and failure to comply with state and federal regulations, and the hospital has been identified nine times for immediate jeopardy since August 2023, a federal category for noncompliance that has placed patients at risk of serious harm.",
+      "A Trinity Health of New England spokesperson told the Courant that patient and colleague safety remain the system's top priority, that it respects nurses' right to decide about representation, and that it continues to focus on recruiting, onboarding and retaining experienced nurses, integrating nurses from its graduate nursing residency program, and recruiting and retaining ancillary staff. State Senator Saud Anwar, co-chair of the legislature's Public Health Committee, noted that Connecticut continues to face a shortage of nurses across the state, and said the hospital is collaborating with the University of Saint Joseph to recruit nurses. This story is healthcare workforce information only, never medical advice."
+    ],
+    source: "Source: Hartford Courant, reported by the Connecticut Hospital Association — December 29, 2026"
+  },
+  {
     headline: "Florida's record dengue year reaches 761 locally caught cases as new cases continue into winter",
     dateISO: "2026-12-29",
     dateDisplay: "Tuesday, December 29, 2026",
