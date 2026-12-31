@@ -44,6 +44,43 @@
  */
 window.VITALPATH_NEWS = [
   {
+    headline: "Orlando Health confirms its Epic return begins today, December 31, with patient census fully reconciled and payroll set for January 4",
+    dateISO: "2026-12-31",
+    dateDisplay: "Thursday, December 31, 2026",
+    lane: "florida",
+    body: [
+      "Orlando Health's systemwide return to its Epic electronic health record begins today, Thursday, December 31, the health system confirmed in its December 30 update on its cyber event page — the follow-up to the plan it first announced on December 29. Go-live teams will monitor the process, and the system said it will keep communicating as the step progresses. Orlando Health took select IT systems offline on December 20 after a cyberattack, and staff across its hospitals have been working through the outage since then.",
+      "The step that had to be finished first is now done. Census reconciliation — matching each hospital's list of current patients back against the record system — stands at 100 percent across the organization and is being maintained in real time, the update said, adding that it is imperative that the census at every site stays up to date in real time. A day earlier the work was still described as nearly complete, so the December 30 update closes that phase of the recovery.",
+      "Payroll is the other workforce piece the update settles. Orlando Health said it remains committed to delivering payroll as scheduled on Monday, January 4, while noting that some team members may receive their funds early and that the timing of availability may vary by financial institution because of the New Year's Day bank holiday. A dedicated call center will be available for team members with paycheck questions, with the number to be shared in a future update, and paycheck stubs will be accessible once system access to Team Member Connect has been restored.",
+      "Care continued at volume during the outage. The same update reported that in a single day across the system, teams completed 502 surgeries, 92 heart catheterizations, 14 electrophysiology procedures and 140 endoscopy procedures, and it repeated that all Orlando Health emergency rooms in Florida are open. The December 30 update did not state whether patient data was taken in the attack, and no such finding is claimed here. This story is health-system and workforce information only, never medical advice."
+    ],
+    source: "Source: Orlando Health cyber event updates page, December 30, 2026 update — December 30, 2026"
+  },
+  {
+    headline: "New federal health law extends community health center and National Health Service Corps funding through the end of 2027",
+    dateISO: "2026-12-31",
+    dateDisplay: "Thursday, December 31, 2026",
+    lane: "national",
+    body: [
+      "President Trump has signed H.R. 2290, the Health Care Extenders and Improvement Act, the House Energy and Commerce Committee announced on December 29, The Staffing Wire reported on December 30. The law reauthorizes the Community Health Center Fund, the National Health Service Corps and the Special Diabetes Programs through December 31, 2027. It also renews public health preparedness programs, including the Strategic National Stockpile.",
+      "The National Health Service Corps is one of the federal government's main tools for placing and keeping clinicians in communities that struggle to recruit them, and community health centers are a major employer of primary-care staff in those same areas. For staffing, The Staffing Wire noted, the extensions give community health centers and National Health Service Corps sites another year of budget certainty for clinician hiring, including contract and temporary coverage. Because the extensions run only through the end of 2027, the same funding question returns next December.",
+      "Other parts of the law reach beyond workforce funding. It requires hospitals to post standard prices for their items and services and to list shoppable services in a consumer-friendly format, bans pharmacy benefit manager spread pricing in Medicaid, adds Medicare Part B payment for some pharmacist services tied to testing and treating respiratory illness, and requires serial numbers on pill presses to curb counterfeit drugs. This story is health policy and workforce information only, never medical advice."
+    ],
+    source: "Source: The Staffing Wire, reporting the House Committee on Energy and Commerce announcement — December 30, 2026"
+  },
+  {
+    headline: "New Hampshire hospital sent some women in labor an hour away after its OB/GYN group shrank from five doctors to two",
+    dateISO: "2026-12-31",
+    dateDisplay: "Thursday, December 31, 2026",
+    lane: "national",
+    body: [
+      "Cheshire Medical Center in Keene, New Hampshire, has sent some women in labor to Dartmouth Hitchcock Medical Center in Lebanon, more than an hour away, about two to three times this year, The Boston Globe reported on December 30, as summarized by The Staffing Wire. Dartmouth Health, which runs both hospitals, cited physician staffing limits and capacity constraints. The latest diversion ran from December 26 to December 29.",
+      "The cause is a small workforce that got smaller. Cheshire is down to two OB/GYN physicians from five after two retired and one moved away in the past six months. The system has advertised for labor and delivery physicians since at least June, and the openings remain part of a recruiting effort that has not yet rebuilt the group.",
+      "Coverage in the meantime is being patched together from inside the system. Dartmouth Hitchcock physicians and an OB hospitalist group are helping cover the unit, which averages about 425 deliveries a year, and Dartmouth Hitchcock OB/GYNs will take on more clinic and surgery work at Cheshire in 2027. The episode is a plain example of how losing three doctors in a small specialty group can change where patients have to travel for care. This story is healthcare workforce information only, never medical advice."
+    ],
+    source: "Source: The Staffing Wire, reporting The Boston Globe — December 30, 2026"
+  },
+  {
     headline: "Orlando Health sets Thursday morning, December 31, to start bringing its Epic record system back across all 28 hospitals after a cyberattack",
     dateISO: "2026-12-30",
     dateDisplay: "Wednesday, December 30, 2026",
